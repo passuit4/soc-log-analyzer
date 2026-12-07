@@ -1,0 +1,16 @@
+Dec  7 20:01:02 server sshd[1234]: Accepted password for fahad from 192.168.1.50 port 51000 ssh2
+Dec  7 20:15:11 server sshd[1235]: Failed password for root from 45.33.12.9 port 40011 ssh2
+Dec  7 20:15:12 server sshd[1235]: Failed password for root from 45.33.12.9 port 40012 ssh2
+Dec  7 20:15:13 server sshd[1235]: Failed password for root from 45.33.12.9 port 40013 ssh2
+Dec  7 20:15:14 server sshd[1235]: Failed password for admin from 45.33.12.9 port 40014 ssh2
+Dec  7 20:15:15 server sshd[1235]: Failed password for admin from 45.33.12.9 port 40015 ssh2
+Dec  7 20:15:16 server sshd[1235]: Failed password for test from 45.33.12.9 port 40016 ssh2
+Dec  7 20:15:17 server sshd[1235]: Failed password for oracle from 45.33.12.9 port 40017 ssh2
+Dec  7 20:15:18 server sshd[1235]: Failed password for root from 45.33.12.9 port 40018 ssh2
+Dec  7 20:30:40 server sshd[1240]: Accepted password for fahad from 192.168.1.50 port 51210 ssh2
+Dec  7 21:02:05 server sshd[1250]: Failed password for admin from 203.0.113.77 port 33001 ssh2
+Dec  7 21:02:06 server sshd[1250]: Failed password for admin from 203.0.113.77 port 33002 ssh2
+Dec  7 21:10:00 server sshd[1260]: Accepted password for maintenance from 10.0.0.5 port 22100 ssh2
+Dec  7 21:20:01 server sshd[1300]: Failed password for ceo_account from 88.1.2.3 port 1001 ssh2
+Dec  7 21:20:05 server sshd[1301]: Failed password for ceo_account from 91.4.5.6 port 1002 ssh2
+Dec  7 21:20:09 server sshd[1302]: Failed password for ceo_account from 23.7.8.9 port 1003 ssh2
